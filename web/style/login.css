@@ -1,0 +1,141 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 19 de mar. de 2026, 19:47:49
+    Author     : Vivian
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Quicksand", sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    position: relative;
+    letter-spacing: 2px
+}
+
+body{
+    background-image: url("../img/Background_2.png");
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    height: 100vh;
+    margin: 0;
+}
+
+/* link cadastrar */
+.btn-top-right {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.login-container {
+    text-align: center;
+    width: 100%;
+    max-width: 450px;
+}
+
+.title {
+    font-size: 28px;
+    margin-bottom: 50px;
+    font-weight: bold;
+}
+
+
+/* Input - linha de baixo */
+input {
+    border: none;
+    border-bottom: 2px solid black;
+    padding: 5px;
+    outline: none; 
+    font-size: 18px;
+    margin-top: 28px;
+    margin-bottom: 12px;
+    background-color: transparent
+}
+
+/* senha e link esqueci senha */
+.input-with-link {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.forgot-link {
+    font-size: 12px;
+    color: #000;
+    text-decoration: underline;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* Botão Entrar */
+.btn-submit {
+    margin-top: 60px;
+    background: white;
+    border: 1.5px solid transparent;
+    padding: 12px 60px;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+    
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.25)
+}
+
+.btn-submit:hover {
+    background: #1F2937;
+    color: white;
+}
+
+
+.link-imagem {
+    display: inline-block; 
+    text-decoration: none;
+    cursor: pointer;
+    
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.link-imagem img {
+    width: 20px;           
+    transition: opacity 0.3s;
+    position: absolute;
+    top: 30px;
+    left: 40px;
+}
+
+.link-imagem:hover img {
+    opacity: 0.5;
+}
+
+.nav-voltar {
+    position: absolute; 
+    top: 0px;          
+    left: 10px;         
+    z-index: 1000;
+}

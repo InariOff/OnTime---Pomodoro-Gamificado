@@ -1,0 +1,79 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 7 de abr. de 2026, 01:43:20
+    Author     : Vivian
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Quicksand", sans-serif;
+    overflow: hidden;
+}
+
+
+.gif-center{
+    width: 250px;
+    margin-bottom: 20px
+}
+
+.container {
+    text-align: center;
+    position: relative;
+    width: 90%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 120px
+}
+
+.logo-text {
+    font-family: "Quicksand", sans-serif;
+    font-size: clamp(6rem, 20vw, 10rem); 
+    color: black; 
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 14px;
+    letter-spacing: 4px;
+    color: #333;
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.btn {
+    text-decoration: none;
+    color: #1F2937;
+    border: 2px solid #1F2937;
+    padding: 8px 38px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.7); 
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #1F2937;
+    color: white;
+}

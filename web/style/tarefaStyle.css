@@ -1,0 +1,496 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 21 de mar. de 2026, 00:40:13
+    Author     : Vivian
+*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Quicksand", sans-serif;
+    letter-spacing: 2px;
+    background-image: url("../img/background_tarefa.png");
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 100vh;
+    margin: 0;
+}
+
+
+/* botão criar tarefa */
+
+ul{
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+    list-style-type: none;
+}
+
+ul li.item-menu a{
+    color:#a6a6a6;
+    text-decoration: none;
+    font-size: 16px;
+    display: flex;
+    letter-spacing: 2px;
+    margin-left: 0;
+}
+
+ul li.item-menu a .txt-link:hover{
+    color: #666666;
+}
+
+ul li.item-menu a .menu-link:hover{
+    color: #666666;
+    cursor: pointer
+}
+
+/* contador de moedas*/
+.top-bar{
+    position: fixed;
+    top: 15px;
+    right: 20px;
+    z-index: 999;
+}
+
+.coin-counter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid #d0d0d0;
+    border-radius: 25px;
+    padding: 5px 15px;
+    width: 110px;
+}
+
+.coin-value {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.icon-coin {
+    width: 20px;
+}
+
+/*guia*/
+.help-counter {
+    display: contents;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 25px;
+    padding: 5px 15px;
+    width: 30px;
+}
+
+.help-value {
+    font-size: 14px;
+    font-weight: bold;
+    
+    margin-top: 10px;
+    margin-left: 70px
+}
+
+.help-value:hover{
+    color: grey;
+    cursor: pointer
+}
+
+
+/*checkbox*/
+
+.checkbox-descanso {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+/*------------------------------------------------------------------------*/
+
+section{
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+    
+}
+
+/* sem lista cadastrada */
+section div.empty-state {
+    text-align: center;
+    color: #a6a6a6; 
+    margin-top: 60px;
+    font-size: 15px;
+    letter-spacing: 2px;
+    display: flex
+}
+
+section div.empty-state strong {
+    color: #000;
+}
+
+fieldset.lista {
+    border: none;
+}
+
+/* janela suspensa */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-box {
+    background: #ffffff;
+    width: 550px;
+    padding: 40px;
+    border: 2px solid white;
+    border-radius: 20px;
+    text-align: center;
+    /*box-shadow: 0px 10px 30px rgba(0,0,0,0.1);*/
+    
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1)
+}
+
+.modal-title {
+    color: black;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* --- INPUTS --- */
+.modal-input-nome {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #666666;
+    padding: 2px 0;
+    font-size: 13px;
+    margin-bottom: 30px;
+    outline: none;
+    letter-spacing: 2px;
+    
+}
+
+.modal-col label {
+    display: contents;
+    color: #333333;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+
+/* botao janela suspensa */
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end; 
+    gap: 15px;
+}
+
+.btn-modal {
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-bottom: #333333;
+}
+
+.btn-cancelar {
+    background: white;
+    color: #1F2937;
+    border: none;
+    
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.25)
+}
+
+.btn-cancelar:hover{
+    background-color: gray;
+    color: white;
+}
+
+.btn-adicionar {
+    background: #1F2937;
+    color: white;
+    border: none;
+    
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.25)
+}
+
+.btn-adicionar:hover{
+    background-color: gray;
+    color: white;
+}
+
+/*botao voltar*/
+.btn-submit_lista {
+    background: none;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-left: 60px;
+    margin-top: 50px
+}
+
+/* divs */
+.modal-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px; 
+    margin-bottom: 30px;
+}
+
+.modal-col {
+    flex: 1; 
+    display: flex;
+    flex-direction: column; 
+}
+
+.modal-input-linha {
+    width: 100%;
+    border: none; 
+    border-bottom: 1px solid #666666;
+    padding: 5px 0;
+    font-size: 12px;
+    outline: none; 
+    background: transparent;
+    color: #333333;
+    font-family: "Quicksand", sans-serif;
+    letter-spacing: 1px;
+}
+
+select.modal-input-linha {
+    cursor: pointer;
+}
+
+/* span tempo-destaque */
+.tempo-destaque {
+    display: inline-flex; 
+    align-items: center;
+    gap: 5px;           
+    color: #666666;    
+    cursor: default;  
+    transition: all 0.3s ease; 
+}
+
+.tempo-destaque:hover {
+    color: white;
+    transform: scale(1.05);
+}
+
+form button.btn-submit_tempolista{
+    background-color: transparent;
+    border: none;
+    color: #000000;                
+    font-weight: bold;  
+    font-size: 16px; 
+    cursor: pointer;
+    padding: 4px 8px;             
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+form button.btn-submit_tempolista:hover {
+    background-color: #e0e0e0;
+}
+
+/*legenda diificuldade no timer*/
+.legenda-dificuldade{
+    margin-top: 10px; 
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.legenda{
+    margin-bottom: 15px;
+}
+
+
+
+/*nome da lista*/
+.nome-lista {
+    width: 100%;
+    max-width: 900px;
+    margin: 50px auto 20px auto;
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nome-lista form {
+    margin: 0;
+}
+
+.nome-lista h1 {
+    margin: 0;
+}
+
+/*tarefas em botão*/
+
+.btnAbrirTimer{
+    width: 600px;
+    height: 40px;
+    
+    border: none;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    box-sizing: border-box
+}
+
+.btnAbrirTimer:hover{
+    cursor: pointer;
+    background-color: grey;
+    color: white
+}
+
+.nome-tarefa{
+    text-align: left;
+}
+
+.tempo-tarefa{
+    font-size: 12px;
+    color: #999;
+}
+
+.btnAbrirTimer:hover .nome-tarefa{
+    color: white;
+}
+
+.modal-input-box {
+    border-collapse: separate;
+    border-spacing: 0 12px;
+}
+
+/*botao deletar tarefa*/
+
+.btn-submit_tarefa{
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    border-radius: 30%;
+
+    background: transparent;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: background-color 0.2s ease;
+    
+    margin-left: 10px
+}
+
+.btn-submit_tarefa:hover{
+    background-color: grey;
+}
+
+/*setar timer*/
+.timer-controls form{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    gap:15px;
+}
+
+.timer-controls label{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.linha-opcao{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.linha-opcao h4{
+    margin:0;
+}
+
+.linha-aposta{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom: 20px
+}
+
+.linha-aposta h4{
+    margin:0;
+}
+
+.linha-aposta input{
+    width:50px;
+    border: none;
+    border-bottom: 2px solid #000;
+    outline: none;
+    background: transparent;
+}
+
+.btntimer{
+    margin-top: 20px;       
+    display: block;         
+    margin-left: auto;      
+    margin-right: auto;     
+    padding: 8px 50px;
+    border: 1.5px solid transparent;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+    font-weight: bold;
+    
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.25)
+}
+
+.btntimer:hover{
+    background: gray;
+    color: white
+}
+
+.grupo-dificuldade{
+    display: flex;
+    justify-items: baseline;
+    gap: 50px
+}
+
+.cancelar{
+    border: 1.5px solid transparent;
+    background:transparent;
+}
+
+.cancelar:hover{
+    color: gray;
+    cursor: pointer
+}
